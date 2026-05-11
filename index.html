@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Catálogo de Livros Senac</title>
+            <link rel="stylesheet" href="style.css">
+
+        
+</head>
+<body>
+    <main class="principal">
+        <h1>Catálogo de Livros Senac</h1>
+        <form id="formulario-livro">
+            <input type="hidden" id="id-do-livro">
+            <div class="titulo-autor">
+                <label for="titulo">Título do livro</label>
+                <input type="text" id="titulo" required placeholder="EX; O pequeno príncipe">
+            </div>
+            <div class="titulo-autor">
+                <label for="autor">Autor do livro</label>
+                <input type="text" id="autor" required placeholder="EX; Antoine de Saint-Exupéry">
+            </div>
+            <button type="submit">Adicionar Livro</button>
+            <button type="button" id="btn-cancelar" class="hidden">Cancelar</button>
+        </form>
+<hr>
+<h3>Livros Adicononados</h3>
+<ul id="tabela-livros" class="hidden"></ul>
+<button type="button" id="btn-ver-livros">Mostrar lista de Livros</button>
+<button type="button" id="btn-esconder-livros" class="hidden">Esconder Lista</button>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+
+
+
+
+</html>
